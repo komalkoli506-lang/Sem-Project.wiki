@@ -1,4 +1,5 @@
 Tile:Financial Portfolio Handling and Income ,Expense Trancker.
+
 ABSTRACT
 This abstract presents an expense tracker application designed to empower users with financial management tools, enabling them to track income and expenses, and generate reports for inform decision making and better financial planning.
 Using an expense tracker helps individuals monitor spending, follow budgets, and save effectively.
